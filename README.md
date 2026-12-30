@@ -1,1 +1,0 @@
-# pollinator-snapshot-quick-guide
